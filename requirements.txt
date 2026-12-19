@@ -1,0 +1,5 @@
+faster-whisper
+ollama
+numpy
+pyannote.audio
+torch
